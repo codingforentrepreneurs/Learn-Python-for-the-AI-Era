@@ -14,3 +14,11 @@ api = FastAPI()
 @api.get("/api/service") # -> HTTP METHOD of 'GET'
 def read_service():
     return {"hello": "world"}
+
+
+# Python Dictionary -> JSON -> http://127.0.0.1:8000/api/data
+# HTTP METHOD of "POST"
+@api.post("/api/data")
+def handle_data(payload:dict):
+    print(payload)
+    return payload
