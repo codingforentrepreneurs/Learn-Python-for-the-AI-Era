@@ -1,3 +1,4 @@
+# uv run fastapi dev 15_api.py
 # fastapi -> FastAPI
 from fastapi import FastAPI
 
