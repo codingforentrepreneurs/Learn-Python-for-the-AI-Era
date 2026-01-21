@@ -5,6 +5,7 @@ description = "Add your description here"
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
+    "anthropic>=0.76.0",
     "django>=5.2,<6.0",
     "fastapi[standard]>=0.128.0",
     "jupyter>=1.1.1",
